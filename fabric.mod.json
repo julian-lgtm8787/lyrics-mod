@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "lyricsky",
+	"version": "${version}",
+	"name": "LyricSky",
+	"description": "Zeigt die Lyrics deines aktuellen Songs (z. B. Spotify) als schwebenden 3D-Text im Himmel. Leicht und schnell.",
+	"authors": ["LyricSky"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.lyricsky.LyricSkyClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
